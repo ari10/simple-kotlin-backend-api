@@ -71,7 +71,7 @@ Git
 IntelliJ IDEA (disarankan)
 
 2️⃣ Clone Repository
-git clone https://github.com/USERNAME/simple-kotlin-backend-api.git
+git clone https://github.com/ari10/simple-kotlin-backend-api.git
 cd simple-kotlin-backend-api
 
 3️⃣ Jalankan Aplikasi
